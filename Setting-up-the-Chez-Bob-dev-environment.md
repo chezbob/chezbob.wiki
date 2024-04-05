@@ -8,7 +8,7 @@ npm run debug
 ```
 Then open `http://localhost:8080/internal/apps/pos` in a browser.
 
-To close the `tmux` panes from the debug command
+To close the `tmux` panes from the debug command, use `Ctrl + B` and then `D` 
 
 ### Getting the right version of node
 ```bash
